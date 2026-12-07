@@ -1599,6 +1599,147 @@
       }
     ],
     "driveVideoId": "1L8c6u6y2TDGS4qcGDKbuJOA1INW2fpTh",
-    "thumbnailImage": "thumbnails/think-about-things.jpg"
+    "thumbnailImage": "thumbnails/think-about-things.jpg",
+    "schedule": [
+      {
+        "show": "2026-12-07",
+        "hide": "2026-12-19"
+      },
+      {
+        "show": "2026-12-21",
+        "hide": "2027-01-09"
+      },
+      {
+        "show": "2027-01-11"
+      }
+    ]
+  },
+  {
+    "id": "song-drive-1mgGc-E2WRl2W_y9RbkxmKSodaMFjh9gU",
+    "title": "Neno Litasimama (The Word Will Stand)",
+    "artist": "Msanii Music Group",
+    "country": "Kenya & Tanzania",
+    "countryCode": "KE",
+    "language": "Swahili (Kiswahili)",
+    "style": "Gospel choir",
+    "facts": [],
+    "countries": [
+      "KE",
+      "TZ"
+    ],
+    "communities": [
+      "Swahili"
+    ],
+    "videoUrl": "",
+    "summary": "Msanii Music Group is a young choir from Nairobi, Kenya (“msanii” means “artist” in Swahili) that started in 2020. “Neno Litasimama” means “The Word Will Stand.” It is a gospel song, a Christian song about faith: grass dries up and flowers fade, but God’s word lasts forever. It was written by Augustine Rutta, a composer from Dar es Salaam, Tanzania, and recorded there in 2023. Kenya and Tanzania are neighbors in East Africa that both speak Swahili. Fun fact: you might already know some Swahili words! “Hakuna matata” means “no worries,” and “simba” means “lion.”",
+    "musicWords": [
+      {
+        "language": "Swahili (Kiswahili)",
+        "word": "muziki"
+      }
+    ],
+    "driveVideoId": "1mgGc-E2WRl2W_y9RbkxmKSodaMFjh9gU",
+    "schedule": [
+      {
+        "show": "2026-12-08",
+        "hide": "2026-12-19"
+      },
+      {
+        "show": "2027-01-04",
+        "hide": "2027-01-09"
+      },
+      {
+        "show": "2027-01-12"
+      }
+    ]
+  },
+  {
+    "id": "song-drive-18Lpi_91BbB4Ehx91spbHncD28HDUqhi6",
+    "title": "SÍGUEME (Follow Me)",
+    "artist": "Xiuhtezcatl y Renata Flores",
+    "country": "Mexico & Peru",
+    "countryCode": "PE",
+    "language": "Quechua, Nahuatl, and Spanish",
+    "style": "Hip hop",
+    "facts": [],
+    "countries": [
+      "PE",
+      "MX"
+    ],
+    "communities": [
+      "Quechua",
+      "Nahua (Aztec)"
+    ],
+    "videoUrl": "",
+    "summary": "Xiuhtezcatl (shoo-TEZ-kaht) is a hip hop artist with Aztec roots in Mexico who was raised in Colorado. Renata Flores is a Quechua singer and rapper from Ayacucho, Peru. “Sígueme” means “Follow me,” and it is sung in three languages: Quechua, Nahuatl, and Spanish. Xiuhtezcatl traveled to Peru and learned some Quechua for this song. Its message: remember where you come from, and take care of water and the Earth. The dancers clicking metal “scissors” are doing the Scissors Dance from Ayacucho. The scissors are their rhythm instrument!",
+    "musicWords": [
+      {
+        "language": "Quechua (Runasimi)",
+        "word": "taki"
+      },
+      {
+        "language": "Nahuatl",
+        "word": "cuicatl"
+      },
+      {
+        "language": "Spanish",
+        "word": "música"
+      }
+    ],
+    "driveVideoId": "18Lpi_91BbB4Ehx91spbHncD28HDUqhi6",
+    "thumbnailVideoId": "hId0RyJf9DQ",
+    "schedule": [
+      {
+        "show": "2026-12-09",
+        "hide": "2026-12-19"
+      },
+      {
+        "show": "2027-01-05",
+        "hide": "2027-01-09"
+      },
+      {
+        "show": "2027-01-13"
+      }
+    ]
+  },
+  {
+    "id": "song-drive-1oDKVlzDDhOxA7jvF1fa3ZPlWh8jdHuWp",
+    "title": "Saraiman",
+    "artist": "Ladaniva",
+    "country": "Romania & Armenia",
+    "countryCode": "RO",
+    "language": "Romanian",
+    "style": "Lăutari (Romani wedding and party music)",
+    "facts": [],
+    "countries": [
+      "RO",
+      "AM"
+    ],
+    "communities": [
+      "Romani",
+      "Armenian"
+    ],
+    "videoUrl": "",
+    "summary": "Ladaniva is a band with Armenian singer Jaklin Baghdasaryan and French trumpet player Louis Thomas. The band name comes from the Lada Niva, an old car both of their dads drove. “Saraiman” is a Romanian word for the upside-down feeling of being in love. It is a lăutari (luh-oo-TAR-ee) song: music of Romani musicians in Romania who play at weddings and parties. It was first sung by Romica Puceanu, a famous Romani singer. The song is from their “Postcards” album, with songs from different countries in different languages, and the video was filmed in a village in Armenia. Can you spot the old Lada car? Listen for the trumpet and voice improvising (making it up on the spot). Fun fact: Ladaniva sang for Armenia at Eurovision 2024 and came in 8th!",
+    "musicWords": [
+      {
+        "language": "Romanian",
+        "word": "muzică"
+      }
+    ],
+    "driveVideoId": "1oDKVlzDDhOxA7jvF1fa3ZPlWh8jdHuWp",
+    "schedule": [
+      {
+        "show": "2026-12-14",
+        "hide": "2026-12-19"
+      },
+      {
+        "show": "2027-01-06",
+        "hide": "2027-01-09"
+      },
+      {
+        "show": "2027-01-14"
+      }
+    ]
   }
 ]
