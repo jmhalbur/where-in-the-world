@@ -1574,5 +1574,31 @@
     ],
     "thumbnailVideoId": "KLJA-srM_yM",
     "driveVideoId": "18yVmhZ-1P_Re1b-PJwD_sfL5faukGlRq"
+  },
+  {
+    "id": "song-drive-1L8c6u6y2TDGS4qcGDKbuJOA1INW2fpTh",
+    "title": "Think About Things",
+    "artist": "Daði Freyr (Daði & Gagnamagnið)",
+    "country": "Iceland",
+    "countryCode": "IS",
+    "language": "English",
+    "style": "Funky synth-pop",
+    "facts": [],
+    "countries": [
+      "IS"
+    ],
+    "communities": [
+      "Icelandic"
+    ],
+    "videoUrl": "",
+    "summary": "Daði Freyr is a musician from Iceland who writes his own songs in a funky pop style with video game-style sounds. He wrote “Think About Things” (2020) about his baby daughter. It was chosen for Eurovision, a music contest between countries in Europe. The 2020 contest was cancelled, but the quirky video with matching sweatshirts and silly dance moves went viral, and the dance became a TikTok challenge. Fun fact: Iceland is an island about the size of Kentucky, with fewer than 400,000 people.",
+    "musicWords": [
+      {
+        "language": "Icelandic (íslenska)",
+        "word": "tónlist"
+      }
+    ],
+    "driveVideoId": "1L8c6u6y2TDGS4qcGDKbuJOA1INW2fpTh",
+    "thumbnailImage": "thumbnails/think-about-things.jpg"
   }
 ]
