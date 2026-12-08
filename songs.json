@@ -1612,7 +1612,8 @@
       {
         "show": "2027-01-11"
       }
-    ]
+    ],
+    "thumbnailVideoId": "VFZNvj-HfBU"
   },
   {
     "id": "song-drive-1mgGc-E2WRl2W_y9RbkxmKSodaMFjh9gU",
@@ -1651,20 +1652,20 @@
       {
         "show": "2027-01-12"
       }
-    ]
+    ],
+    "thumbnailVideoId": "btOH4h19EdI"
   },
   {
     "id": "song-drive-18Lpi_91BbB4Ehx91spbHncD28HDUqhi6",
     "title": "SÍGUEME (Follow Me)",
     "artist": "Xiuhtezcatl y Renata Flores",
-    "country": "Mexico & Peru",
+    "country": "Ayacucho, Peru",
     "countryCode": "PE",
     "language": "Quechua, Nahuatl, and Spanish",
     "style": "Hip hop",
     "facts": [],
     "countries": [
-      "PE",
-      "MX"
+      "PE"
     ],
     "communities": [
       "Quechua",
@@ -1740,6 +1741,7 @@
       {
         "show": "2027-01-14"
       }
-    ]
+    ],
+    "thumbnailVideoId": "vGGbp88ziXU"
   }
 ]
